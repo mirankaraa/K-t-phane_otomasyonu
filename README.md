@@ -33,6 +33,8 @@ Bu proje, kütüphane yönetim süreçlerini kolaylaştırmak amacıyla gelişti
 
 ### 3. Üye Sayfası
 <img width="946" height="486" alt="image" src="https://github.com/user-attachments/assets/3afb7d2a-09a3-4641-a13a-7e0e80cfcf73" />
+<img width="1012" height="538" alt="image" src="https://github.com/user-attachments/assets/be263f59-40bb-4dbc-be16-4297fff98f57" />
+
 
 
 
